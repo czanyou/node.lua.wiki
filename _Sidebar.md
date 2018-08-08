@@ -1,4 +1,4 @@
 # Node.lua
 
-* [Documents](docs.md)
-* [API](api.md)
+* [Documents](https://github.com/czanyou/node.lua/blob/master/docs/docs/README.md)
+* [API](https://github.com/czanyou/node.lua/blob/master/docs/api/README.md)
